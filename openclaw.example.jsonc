@@ -1,0 +1,18 @@
+{
+  // 将本仓库的 skills 目录加入 OpenClaw 的技能加载路径。
+  // 字段名可能因 OpenClaw 版本而异，这里提供的是“额外技能目录”思路示例。
+  "skills": {
+    "enabled": true,
+    "load": {
+      "extraDirs": [
+        "/absolute/path/to/local-watermark-remover-pack/skills"
+      ]
+    }
+  },
+  "env": {
+    // 可选：指定 Python 解释器
+    "WATERMARK_PYTHON": "/absolute/path/to/.venv-watermark/bin/python",
+    // 可选：指定模型目录
+    "WATERMARK_MODEL_DIR": "/absolute/path/to/local-watermark-remover-pack/skills/local-watermark-remover/models"
+  }
+}
